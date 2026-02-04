@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://tanqeet.pages.dev/sitemap.xml
+
+# Crawl-delay (optional)
+Crawl-delay: 10
+
+# Disallow admin or private directories (if any)
+# Disallow: /admin/
+# Disallow: /private/
